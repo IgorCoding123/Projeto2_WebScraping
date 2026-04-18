@@ -1,0 +1,5 @@
+selenium
+requests
+rich
+webdriver-manager
+python-telegram-bot
